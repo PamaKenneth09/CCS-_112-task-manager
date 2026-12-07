@@ -42,8 +42,12 @@ function statusBadge(string $status): string {
 </nav>
 
 <div class="container pb-5">
-    <div class="d-flex flex-wrap justify-content-between align-items-center mb-3 gap-2">
-        <h1 class="h3 mb-0">Task List</h1>
+    <div class="page-heading d-flex flex-wrap justify-content-between align-items-center mb-4 gap-3">
+        <div>
+            <p class="page-eyebrow mb-2">YOUR WORKSPACE</p>
+            <h1 class="mb-1">Task List</h1>
+            <p class="page-subtitle mb-0">Keep track of what matters and make progress every day.</p>
+        </div>
         <a href="create.php" class="btn btn-primary">+ Add New Task</a>
     </div>
 

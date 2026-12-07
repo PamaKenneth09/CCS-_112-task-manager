@@ -107,7 +107,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 <div class="container pb-5">
     <div class="row justify-content-center">
         <div class="col-lg-7">
-            <div class="card shadow-sm">
+            <div class="card form-card shadow-sm">
                 <div class="card-body p-4">
                     <h2 class="h4 mb-3">Edit Task</h2>
 
