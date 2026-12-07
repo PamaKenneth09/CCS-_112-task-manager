@@ -56,21 +56,6 @@ function statusBadge(string $status): string {
             Task added successfully!
             <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
         </div>
-    <?php elseif (isset($_GET['updated']) && $_GET['updated'] === '1'): ?>
-        <div class="alert alert-success alert-dismissible fade show" role="alert">
-            Task updated successfully!
-            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-        </div>
-    <?php elseif (isset($_GET['deleted']) && $_GET['deleted'] === '1'): ?>
-        <div class="alert alert-success alert-dismissible fade show" role="alert">
-            Task deleted successfully!
-            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-        </div>
-    <?php elseif (isset($_GET['error'])): ?>
-        <div class="alert alert-danger alert-dismissible fade show" role="alert">
-            <?= htmlspecialchars($_GET['error'], ENT_QUOTES, 'UTF-8') ?>
-            <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
-        </div>
     <?php endif; ?>
 
     <div class="card shadow-sm">
@@ -92,7 +77,6 @@ function statusBadge(string $status): string {
                                 <th>Due Date</th>
                                 <th>Status</th>
                                 <th>Created At</th>
-                                <th class="text-nowrap">Actions</th>
                             </tr>
                         </thead>
                         <tbody>
@@ -113,14 +97,6 @@ function statusBadge(string $status): string {
                                         </span>
                                     </td>
                                     <td class="text-muted small"><?= htmlspecialchars($task['created_at'], ENT_QUOTES, 'UTF-8') ?></td>
-                                    <td class="text-nowrap">
-                                        <a href="edit.php?id=<?= urlencode((string)$task['id']) ?>" class="btn btn-sm btn-outline-primary">Edit</a>
-                                        <form action="delete.php" method="POST" class="d-inline"
-                                              onsubmit="return confirm('Delete this task?');">
-                                            <input type="hidden" name="id" value="<?= htmlspecialchars((string)$task['id'], ENT_QUOTES, 'UTF-8') ?>">
-                                            <button type="submit" class="btn btn-sm btn-outline-danger">Delete</button>
-                                        </form>
-                                    </td>
                                 </tr>
                             <?php endforeach; ?>
                         </tbody>

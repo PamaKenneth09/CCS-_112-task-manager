@@ -1,7 +1,7 @@
 Project Title: Task Manager Web Application (CCS112 - Prelim Laboratory 1)
 Selected Domain: Task or Event Manager
 Database Name: task_manager_db
-Scope: Full CRUD (CREATE, READ, UPDATE, and DELETE)
+Scope: CREATE and READ operations only
 
 Setup Instructions:
 1. Install and open XAMPP. Start Apache and MySQL.
@@ -14,5 +14,3 @@ How to Run:
 1. Open your browser and go to http://localhost/task-manager/index.php
 2. View saved tasks in the responsive table.
 3. Click "+ Add New Task" to open create.php and submit a new task.
-4. Use "Edit" to update a task.
-5. Use "Delete" to remove a task after confirmation.

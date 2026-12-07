@@ -2,7 +2,7 @@
 $host = 'localhost';
 $dbname = 'task_manager_db';
 $username = 'root';
-$password = ''; // Default XAMPP password is empty
+$password = ''; 
 
 try {
     $pdo = new PDO(
